@@ -1,0 +1,37 @@
+﻿node_modules/
+.DS_Store
+*.bak
+data/*.tmp.json
+
+# Local application data
+/data/db.json
+
+# Local environment files; keep the safe template commit-able
+.env
+.env.*
+!.env.example
+!.env.*.example
+
+# Private keys and certificates
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+*.cer
+*.cert
+*.jks
+*.keystore
+
+# Local credentials and secrets
+**/*credential*
+**/*secret*
+**/*token*
+
+# Common temporary and editor files
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+*.log
